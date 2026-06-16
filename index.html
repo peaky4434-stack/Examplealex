@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hello App</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6dd5ed, #2193b0);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .container {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+
+    input {
+      padding: 10px;
+      margin-top: 10px;
+      width: 90%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      margin-top: 12px;
+      padding: 10px 15px;
+      border: none;
+      background: #2193b0;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #176b85;
+    }
+
+    h2 {
+      margin-top: 15px;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Enter Your Name</h1>
+
+    <input type="text" id="nameInput" placeholder="Type your name here">
+
+    <br>
+
+    <button onclick="sayHello()">Submit</button>
+
+    <h2 id="greeting"></h2>
+  </div>
+
+  <script>
+    function sayHello() {
+      const name = document.getElementById("nameInput").value;
+      const greeting = document.getElementById("greeting");
+
+      if (name.trim() === "") {
+        greeting.innerText = "Please enter your name!";
+      } else {
+        greeting.innerText = "Hello " + name + " 👋";
+      }
+    }
+  </script>
+
+</body>
+    </html>
